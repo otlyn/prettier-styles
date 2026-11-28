@@ -1,0 +1,36 @@
+{
+  "name": "@otlyn/prettier-styles",
+  "version": "0.1.0",
+  "description": "Shape-aware formatting for @otlyn/styles",
+  "author": "Otlyn Black",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otlyn/prettier-styles.git"
+  },
+  "exports": {
+    ".": "./prettier-styles.mjs"
+  },
+  "files": [
+    "prettier-styles.mjs"
+  ],
+  "scripts": {
+    "test": "node --test prettier-styles.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "peerDependencies": {
+    "prettier": "^3.9.9"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.9",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript": "^5"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
