@@ -13,3 +13,7 @@ npm install --save-dev prettier @otlyn/prettier-styles
 
 Add `"@otlyn/prettier-styles"` to the `plugins` array in your Prettier
 configuration, then run Prettier as usual.
+
+## License
+
+[MIT](./LICENSE) © Otlyn Black.
